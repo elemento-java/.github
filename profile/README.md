@@ -14,7 +14,7 @@ Elemento makes working with [Elemental2](https://github.com/google/elemental2) s
 - 🧱 **Builder API**: create HTML, SVG and MathML elements with a fluent, type-safe API
 - 🎯 **Event handlers & selectors**: typed DOM events and CSS selectors
 - 🌳 **DOM helpers**: find, iterate and manipulate the DOM tree, attach/detach observers
-- 🧭 **Router**: slash-based routing with parameters and async loaders
+- 🧭 **Router**: slash-based routing with parameters and async loaders (`/a/:b/:c?`)
 - 🔀 **Flow**: run async tasks in parallel, in sequence, or while a condition holds
 - 🌍 **Intl & logging**: the JavaScript Intl API and a thin `console` logger
 - ⚡ **GWT & J2CL**: works with both, with minimal dependencies
