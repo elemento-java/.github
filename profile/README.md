@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/elemento-java/assets/main/elemento.svg" alt="Elemento" width="160">
-</p>
-
 <h3 align="center">Type-safe builders and helpers for building web UIs in Java with GWT and J2CL</h3>
 
 <p align="center">
