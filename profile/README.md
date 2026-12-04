@@ -1,4 +1,4 @@
-<h3 align="center">Type-safe builders and helpers for building web UIs in Java with GWT and J2CL</h3>
+<h1 align="center">Type-safe builders and helpers for building web UIs in Java with GWT and J2CL</h3>
 
 <p align="center">
   <a href="https://elemento-java.github.io/">Documentation</a> ·
